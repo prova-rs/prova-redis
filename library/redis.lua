@@ -75,7 +75,7 @@ function Client:close() end
 ---@return redis.Resource
 function redis.container(ctx, opts) end
 
---- Attach a client (the standard `client` facet). This plugin's client is docker-exec — it drives
+--- Attach a client (the standard `client` facet). This package's client is docker-exec — it drives
 --- redis-cli inside a `container` handle — so attaching by URL alone is not supported; in practice
 --- use the `client` field of `redis.container(ctx)` instead.
 ---@param url string

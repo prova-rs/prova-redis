@@ -1,6 +1,7 @@
--- prova-redis — a cache resource plugin for Prova (Redis cache for Prova — docker-exec over redis-cli, zero native code). A docker-exec
--- plugin: zero native code. It provisions an ephemeral container via `prova.containerized`, waits for
--- readiness, and drives the CLI already in the image via `container:run` — the whole exec-CLI SDK.
+-- prova-redis: a Redis cache for Prova tests, driven over redis-cli with no native code. A docker-exec
+-- package; its contract is docs/design/contract.md. It provisions an ephemeral container via
+-- `prova.containerized`, waits for readiness, and drives the CLI already in the image via
+-- `container:run`, the whole exec-CLI SDK.
 --
 --   local redis = require("redis")
 --   local r = redis.container(ctx)      -- { client, url, container }
